@@ -1,7 +1,7 @@
 {
-  "name": "FairShare — Shared Expenses",
-  "short_name": "FairShare",
-  "description": "Track group expenses and settle balances fairly.",
+  "name": "SimBizz FairShare — Shared Expenses",
+  "short_name": "SimBizz FairShare",
+  "description": "SimBizz FairShare helps groups track expenses and settle balances fairly.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f5f6fa",
