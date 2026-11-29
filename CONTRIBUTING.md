@@ -1,22 +1,20 @@
-# Contributing to FairShare
+# SimBizz FairShare — Support and feedback
 
-Thanks for considering a contribution.
+SimBizz is the owner and maintainer of SimBizz FairShare and controls changes to the official codebase.
 
-## Before opening an issue
+## Report a bug
 
-- Search existing issues to avoid duplicates.
+- Search existing Issues before opening a new one.
 - Include the browser and operating system when reporting a UI problem.
-- Include sample steps and expected versus actual results.
-- Never attach real financial records, personal information or credentials.
+- Provide clear reproduction steps and the expected versus actual result.
+- Do not attach real financial records, personal information, credentials, or other sensitive data.
 
-## Development
+## Suggest a feature
 
-1. Fork the repository and create a focused branch.
-2. Run the app with \`python3 -m http.server 4173\`.
-3. Run \`npm test\` before submitting changes.
-4. Add or update tests when changing monetary calculations.
-5. Keep dependencies small and document any new runtime requirements.
+Feature ideas and usability suggestions are welcome through GitHub Issues. Please explain the use case and the problem the suggestion would solve.
 
-## Pull requests
+## Official code and license
 
-Keep pull requests focused. Describe the user-visible change, the reason for it, and how you tested it. UI changes should remain usable on narrow mobile screens and with keyboard navigation.
+The official source code is maintained by SimBizz. The SimBizz Restricted Use License (SRUL) 1.0 permits use and sharing of unmodified copies, but does not permit modifications, derivative works, rebranding, or removal of ownership notices.
+
+Please do not submit modified or derivative copies as pull requests. SimBizz will review feedback and decide which changes to make to the official project.
