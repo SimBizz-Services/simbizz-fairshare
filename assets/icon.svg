@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="32" fill="#635bdf"/><path d="M37 35h55v16H55v13h32v15H55v16H37z" fill="#fff"/><circle cx="91" cy="92" r="11" fill="#91e5c3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="SimBizz FairShare">
+  <rect width="128" height="128" rx="30" fill="#635bdf"/>
+  <path d="M87 34H48c-13 0-21 8-21 19s8 18 21 18h32c5 0 8 3 8 7s-3 7-8 7H29v15h52c14 0 22-8 22-21s-8-21-22-21H49c-5 0-8-2-8-6s3-7 8-7h38z" fill="#fff"/>
+  <circle cx="96" cy="101" r="9" fill="#91e5c3"/>
+</svg>
