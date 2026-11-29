@@ -1,21 +1,91 @@
-MIT License
+SIMBIZZ RESTRICTED USE LICENSE (SRUL) 1.0
 
-Copyright (c) 2026 FairShare contributors
+Copyright (c) 2026 SimBizz. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license applies to SimBizz FairShare and the accompanying source code,
+documentation, artwork, names, and other materials distributed with it
+(collectively, the "Software").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. OWNERSHIP
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The Software, including its source code, design, branding, product name, logos,
+documentation, and all associated intellectual property rights, is and remains
+the exclusive property of SimBizz ("Owner"). No ownership, copyright, trademark,
+or other intellectual property right is transferred to a recipient by this
+license. All rights not expressly granted below are reserved by the Owner.
+
+2. PERMISSION TO USE
+
+Subject to the terms of this license, the Owner grants every individual or
+organization a worldwide, non-exclusive, royalty-free, non-transferable,
+limited permission to download, install, run, access, and use the unmodified
+Software for lawful personal, educational, and business purposes.
+
+You may make and distribute exact, unmodified copies of the Software, provided
+that each copy includes this license and all copyright, ownership, and
+proprietary notices. Each recipient must be given this license and is subject
+to its terms.
+
+3. RESTRICTIONS
+
+You must not, and must not permit another person to:
+
+- Modify, adapt, translate, alter, or create derivative works based on the
+  Software.
+- Remove, obscure, or change any copyright, ownership, license, or proprietary
+  notice included with the Software.
+- Change or remove the SimBizz name, product branding, logos, or attribution.
+- Claim authorship or ownership of the Software, or represent the Software as
+  your own product.
+- Distribute or make available a modified version of the Software.
+- Sublicense the Software or imply that you have authority to grant rights in
+  the Software beyond the permissions stated in this license.
+- Use SimBizz names, logos, or trademarks in a way that suggests sponsorship,
+  endorsement, or affiliation without prior written permission.
+
+Nothing in this license limits a restriction to the extent that applicable law
+does not permit that restriction.
+
+4. RESERVATION OF RIGHTS
+
+The Software is provided for use, not transfer of ownership. The Owner retains
+all rights not expressly granted in this license. Any rights not specifically
+listed in Section 2 are reserved by SimBizz.
+
+5. TERMINATION
+
+The permissions granted by this license automatically terminate if you fail to
+comply with its terms. Upon termination, you must stop using and distributing
+the Software and destroy copies in your possession or control, except where
+retention is required by applicable law.
+
+6. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF
+ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+NON-INFRINGEMENT. THE OWNER DOES NOT WARRANT THAT THE SOFTWARE WILL BE
+UNINTERRUPTED, ERROR-FREE, OR SUITABLE FOR ANY PARTICULAR USE.
+
+7. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SIMBIZZ SHALL NOT BE LIABLE
+FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE
+DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, REVENUE, OR BUSINESS, ARISING OUT OF
+OR RELATED TO THE SOFTWARE OR THIS LICENSE, EVEN IF ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGES.
+
+8. GOVERNING LAW
+
+This license is subject to applicable law. If any provision is held
+unenforceable, the remaining provisions will remain in effect to the maximum
+extent permitted by law.
+
+9. ENTIRE LICENSE
+
+This document is the complete license governing use of the Software unless the
+Owner gives you a separate written agreement. Any exception or additional
+permission must be granted in writing by SimBizz.
+
+For permissions beyond those expressly granted here, contact SimBizz through:
+https://github.com/SimBizz-Services
