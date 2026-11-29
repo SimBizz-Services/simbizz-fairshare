@@ -1,4 +1,4 @@
-name: Deploy FairShare to GitHub Pages
+name: Deploy SimBizz FairShare to GitHub Pages
 
 on:
   push:
