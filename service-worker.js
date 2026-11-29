@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fairshare-v1';
+const CACHE_NAME = 'simbizz-fairshare-v1';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './src/app.js', './src/ledger.js', './src/styles.css', './assets/icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
